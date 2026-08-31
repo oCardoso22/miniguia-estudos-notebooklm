@@ -1,4 +1,4 @@
-📋 Prompt Final Preenchido (Passo 3):
+Prompt Final Preenchido (Passo 3):
 Atue como analista de dados e especialista em Experiência do Cliente (CX).
 
 Sua tarefa é analisar a base de feedbacks negativos de usuários para identificar as principais dores, problemas recorrentes e gargalos operacionais enfrentados pelos clientes.
